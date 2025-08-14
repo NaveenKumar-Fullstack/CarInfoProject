@@ -6,7 +6,7 @@ public class Car {
 
         make= "Toyota";
         model="Camry";
-        mileage=45000.5;
+        mileage=46000.5;
 
         System.out.println("make:"+make+"model: "+model+"mileage: "+mileage);
     }
